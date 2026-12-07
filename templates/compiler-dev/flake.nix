@@ -25,6 +25,7 @@
         devShells.default = pkgs.mkShell {
           nativeBuildInputs = with pkgs;
             [
+              stdenv.cc.cc.lib
               cmake
               gdb
               libxml2
