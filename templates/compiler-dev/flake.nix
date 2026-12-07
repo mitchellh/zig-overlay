@@ -40,6 +40,7 @@
               lld
               llvm
             ]);
+          ZIG_DEBUG_CMD="1";
 
           hardeningDisable = ["all"];
         };
