@@ -2,7 +2,7 @@
   description = "Zig compiler development.";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
+    nixpkgs.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     flake-utils.url = "github:numtide/flake-utils";
 
     # Used for shell.nix
@@ -25,6 +25,7 @@
         devShells.default = pkgs.mkShell {
           nativeBuildInputs = with pkgs;
             [
+              stdenv.cc.cc.lib
               cmake
               gdb
               libxml2
@@ -33,12 +34,13 @@
               wasmtime
               zlib
             ]
-            ++ (with llvmPackages_21; [
+            ++ (with llvmPackages_23; [
               clang
               clang-unwrapped
               lld
               llvm
             ]);
+          ZIG_DEBUG_CMD="1";
 
           hardeningDisable = ["all"];
         };
