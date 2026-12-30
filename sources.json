@@ -36,34 +36,34 @@
     },
     "latest": {
       "x86_64-darwin": {
-        "url": "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.2036+f914f9f60.tar.xz",
-        "sha256": "a4658c158f8fd2a5f593ccb352fc4cc72b63204e5f37678394a3f2f28c88d0cf",
-        "version": "0.18.0-dev.2036+f914f9f60"
+        "url": "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.2038+a539e62dd.tar.xz",
+        "sha256": "445815e7d7fa33717ddb04791beae12933d0858cab2791d745d092893c8f0e81",
+        "version": "0.18.0-dev.2038+a539e62dd"
       },
       "aarch64-darwin": {
-        "url": "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.2036+f914f9f60.tar.xz",
-        "sha256": "6a02c72cda3e1076c0f4767da4c7651b9d49742b276debe8cf642f1925cc88ca",
-        "version": "0.18.0-dev.2036+f914f9f60"
+        "url": "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.2038+a539e62dd.tar.xz",
+        "sha256": "9e6670a17c24c920979a026992050a7600a8b7beee3e998856cf7508b54089c8",
+        "version": "0.18.0-dev.2038+a539e62dd"
       },
       "x86_64-linux": {
-        "url": "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.2036+f914f9f60.tar.xz",
-        "sha256": "58da677df5653d1b00c63a86d029736ab510c86246b65f9257b1ee26e8c2f66f",
-        "version": "0.18.0-dev.2036+f914f9f60"
+        "url": "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.2038+a539e62dd.tar.xz",
+        "sha256": "9e2fa13d06ae1b3d8b96bbd35fdb56b9bcac554d3b0dfaa82c5305ede2e09e4e",
+        "version": "0.18.0-dev.2038+a539e62dd"
       },
       "aarch64-linux": {
-        "url": "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.2036+f914f9f60.tar.xz",
-        "sha256": "550e771dc7e4db33433691baa96c50589c52a848073166a5b6679f2405a1e1fe",
-        "version": "0.18.0-dev.2036+f914f9f60"
+        "url": "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.2038+a539e62dd.tar.xz",
+        "sha256": "af11e504c8c70c8bf03b3da2c3a4719e0d410d6e2d22b1f9ee70a6984baedb9b",
+        "version": "0.18.0-dev.2038+a539e62dd"
       },
       "x86_64-windows": {
-        "url": "https://ziglang.org/builds/zig-x86_64-windows-0.18.0-dev.2036+f914f9f60.zip",
-        "sha256": "cfaaa7a194fbbe025e2465f681b5abe2aad3efd14a43b016a5b053fadf10f22b",
-        "version": "0.18.0-dev.2036+f914f9f60"
+        "url": "https://ziglang.org/builds/zig-x86_64-windows-0.18.0-dev.2038+a539e62dd.zip",
+        "sha256": "d21f32230b7c45851cea551061900820b9f5d9dff00dcd638b7e48883cf564dd",
+        "version": "0.18.0-dev.2038+a539e62dd"
       },
       "aarch64-windows": {
-        "url": "https://ziglang.org/builds/zig-aarch64-windows-0.18.0-dev.2036+f914f9f60.zip",
-        "sha256": "1de826d2db1c54d91ab98f723806f69b1c5ad078a878658c15b76f5d532d585c",
-        "version": "0.18.0-dev.2036+f914f9f60"
+        "url": "https://ziglang.org/builds/zig-aarch64-windows-0.18.0-dev.2038+a539e62dd.zip",
+        "sha256": "ed1772010eb61a46d09279e7dbe5793bbabcea9a2e68191536dc819e0cd47bb6",
+        "version": "0.18.0-dev.2038+a539e62dd"
       }
     },
     "2021-02-20": {
@@ -45783,6 +45783,38 @@
         "url": "https://ziglang.org/builds/zig-aarch64-windows-0.18.0-dev.2036+f914f9f60.zip",
         "sha256": "1de826d2db1c54d91ab98f723806f69b1c5ad078a878658c15b76f5d532d585c",
         "version": "0.18.0-dev.2036+f914f9f60"
+      }
+    },
+    "2026-12-29": {
+      "x86_64-darwin": {
+        "url": "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.2038+a539e62dd.tar.xz",
+        "sha256": "445815e7d7fa33717ddb04791beae12933d0858cab2791d745d092893c8f0e81",
+        "version": "0.18.0-dev.2038+a539e62dd"
+      },
+      "aarch64-darwin": {
+        "url": "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.2038+a539e62dd.tar.xz",
+        "sha256": "9e6670a17c24c920979a026992050a7600a8b7beee3e998856cf7508b54089c8",
+        "version": "0.18.0-dev.2038+a539e62dd"
+      },
+      "x86_64-linux": {
+        "url": "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.2038+a539e62dd.tar.xz",
+        "sha256": "9e2fa13d06ae1b3d8b96bbd35fdb56b9bcac554d3b0dfaa82c5305ede2e09e4e",
+        "version": "0.18.0-dev.2038+a539e62dd"
+      },
+      "aarch64-linux": {
+        "url": "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.2038+a539e62dd.tar.xz",
+        "sha256": "af11e504c8c70c8bf03b3da2c3a4719e0d410d6e2d22b1f9ee70a6984baedb9b",
+        "version": "0.18.0-dev.2038+a539e62dd"
+      },
+      "x86_64-windows": {
+        "url": "https://ziglang.org/builds/zig-x86_64-windows-0.18.0-dev.2038+a539e62dd.zip",
+        "sha256": "d21f32230b7c45851cea551061900820b9f5d9dff00dcd638b7e48883cf564dd",
+        "version": "0.18.0-dev.2038+a539e62dd"
+      },
+      "aarch64-windows": {
+        "url": "https://ziglang.org/builds/zig-aarch64-windows-0.18.0-dev.2038+a539e62dd.zip",
+        "sha256": "ed1772010eb61a46d09279e7dbe5793bbabcea9a2e68191536dc819e0cd47bb6",
+        "version": "0.18.0-dev.2038+a539e62dd"
       }
     }
   },
